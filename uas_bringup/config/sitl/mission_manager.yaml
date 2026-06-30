@@ -1,0 +1,19 @@
+uas_mission_manager:
+  ros__parameters:
+    status_publish_rate_hz: 5.0
+    vehicle_state_timeout_s: 1.0
+    safety_status_timeout_s: 1.0
+    require_guided_mode_for_enable: true
+
+    mission_request_topic: "/mission/request"
+    vehicle_state_topic: "/vehicle/state"
+    safety_status_topic: "/safety/status"
+
+    active_goal_topic: "/mission/active_goal"
+    autonomy_status_topic: "/autonomy/status"
+
+    enable_service: "/autonomy/enable"
+    disable_service: "/autonomy/disable"
+    resume_service: "/autonomy/resume"
+    abort_service: "/mission/abort"
+    execute_action: "/mission/execute"

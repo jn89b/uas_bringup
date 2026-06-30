@@ -1,0 +1,33 @@
+uas_pymavlink_command_gateway:
+  ros__parameters:
+    connection_url: "udpin:0.0.0.0:14600"
+    source_system_id: 191
+    source_component_id: 191
+    target_system_id: 0
+    target_component_id: 0
+
+    heartbeat_period_s: 1.0
+    heartbeat_timeout_s: 2.0
+    reconnect_delay_s: 1.0
+
+    # Remains disabled until an approved flight-test procedure enables it.
+    command_output_enabled: false
+    state_timeout_s: 0.25
+    require_autonomy_executing: true
+    guided_modes: ["GUIDED"]
+    allowed_source_types: [0, 2]
+
+    allow_navigation_commands: true
+    allow_attitude_commands: false
+    allow_body_rate_commands: false
+    allow_actuator_commands: false
+    actuator_control_group: 0
+
+    approved_command_topic: "/autonomy/approved_command"
+    vehicle_state_topic: "/vehicle/state"
+    vehicle_health_topic: "/vehicle/health"
+    safety_status_topic: "/safety/status"
+    autonomy_status_topic: "/autonomy/status"
+    gateway_status_topic: "/gateway/status"
+    set_output_enabled_service: "/gateway/set_command_output_enabled"
+    status_publish_rate_hz: 10.0

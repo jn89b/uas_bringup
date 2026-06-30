@@ -1,0 +1,28 @@
+uas_guidance:
+  ros__parameters:
+    guidance_rate_hz: 30.0
+    status_publish_rate_hz: 5.0
+    vehicle_state_timeout_s: 0.20
+    autonomy_status_timeout_s: 0.50
+    command_ttl_s: 0.15
+    require_autonomy_executing: true
+
+    vehicle_state_topic: "/vehicle/state"
+    trajectory_topic: "/trajectory"
+    autonomy_status_topic: "/autonomy/status"
+    guidance_command_topic: "/guidance/command"
+    guidance_status_topic: "/guidance/status"
+
+    # Conservative defaults. Tune from SITL with documented test cards.
+    default_airspeed_mps: 22.0
+    course_to_roll_gain: 1.0
+    altitude_to_pitch_gain_rad_per_m: 0.015
+    climb_rate_damping_gain_rad_per_mps: 0.05
+    airspeed_to_throttle_gain_per_mps: 0.02
+    trim_throttle_norm: 0.50
+
+    max_roll_rad: 0.4363323129
+    min_pitch_rad: -0.0872664626
+    max_pitch_rad: 0.0872664626
+    minimum_throttle_norm: 0.20
+    maximum_throttle_norm: 0.75

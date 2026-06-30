@@ -1,0 +1,32 @@
+uas_command_arbiter:
+  ros__parameters:
+    command_publish_rate_hz: 30.0
+    status_publish_rate_hz: 5.0
+
+    vehicle_state_timeout_s: 0.25
+    safety_status_timeout_s: 0.50
+    autonomy_status_timeout_s: 0.50
+
+    guided_modes: ["GUIDED"]
+    require_guided_mode: true
+    require_autonomy_executing: true
+
+    allow_manual_recovery_commands: false
+    allow_safety_commands: false
+    allow_test_commands: false
+
+    autonomy_priority: 100
+    manual_recovery_priority: 200
+    safety_priority: 255
+    test_priority: 10
+
+    autonomy_command_topic: "/guidance/command"
+    manual_recovery_command_topic: "/recovery/guidance_command"
+    safety_command_topic: "/safety/guidance_command"
+    test_command_topic: "/test/guidance_command"
+    vehicle_state_topic: "/vehicle/state"
+    safety_status_topic: "/safety/status"
+    autonomy_status_topic: "/autonomy/status"
+
+    approved_command_topic: "/autonomy/approved_command"
+    status_topic: "/arbiter/status"

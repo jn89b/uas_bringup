@@ -1,0 +1,32 @@
+uas_safety_supervisor:
+  ros__parameters:
+    publish_rate_hz: 10.0
+    vehicle_state_timeout_s: 1.0
+    vehicle_health_timeout_s: 1.0
+    autonomy_status_timeout_s: 1.0
+
+    require_fcu_connected: true
+    require_gps_valid: true
+    require_ekf_valid: true
+    require_home_position_valid: true
+
+    # Many ArduPilot SITL setups do not publish a realistic battery source.
+    # Keep this false only for baseline SITL. Hardware profile requires it.
+    require_battery_valid: false
+    minimum_battery_percent: 25.0
+    critical_battery_percent: 15.0
+
+    require_guided_mode_for_command_output: true
+    guided_modes: ["GUIDED"]
+    require_autonomy_enabled: true
+    require_authority_granted: true
+    require_autonomy_executing: true
+
+    external_inhibit_topic: "/safety/external_inhibit"
+    local_inhibit_default: false
+
+    vehicle_state_topic: "/vehicle/state"
+    vehicle_health_topic: "/vehicle/health"
+    autonomy_status_topic: "/autonomy/status"
+    safety_status_topic: "/safety/status"
+    set_local_inhibit_service: "/safety/set_local_inhibit"

@@ -1,0 +1,36 @@
+uas_mavros_state_adapter:
+  ros__parameters:
+    publish_rate_hz: 30.0
+
+    state_timeout_s: 1.0
+    global_position_timeout_s: 1.0
+    relative_altitude_timeout_s: 1.0
+    local_pose_timeout_s: 1.0
+    local_velocity_timeout_s: 1.0
+    imu_timeout_s: 1.0
+    vfr_timeout_s: 1.0
+    battery_timeout_s: 5.0
+    home_timeout_s: 10.0
+    ekf_valid_timeout_s: 1.0
+
+    map_frame_id: "map"
+
+    # Set this only after verifying the MAVROS global altitude datum.
+    global_altitude_reference: "UNKNOWN"
+
+    # Point to your proven estimator-health Bool topic before flight.
+    ekf_valid_topic: ""
+    infer_ekf_valid: false
+
+    state_topic: "/mavros/state"
+    global_position_topic: "/mavros/global_position/global"
+    relative_altitude_topic: "/mavros/global_position/rel_alt"
+    local_pose_topic: "/mavros/local_position/pose"
+    local_velocity_topic: "/mavros/local_position/velocity_local"
+    imu_topic: "/mavros/imu/data"
+    vfr_topic: "/mavros/vfr_hud"
+    battery_topic: "/mavros/battery"
+    home_topic: "/mavros/home_position/home"
+
+    vehicle_state_topic: "/vehicle/state"
+    vehicle_health_topic: "/vehicle/health"

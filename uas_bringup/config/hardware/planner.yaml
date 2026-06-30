@@ -1,0 +1,32 @@
+uas_planner:
+  ros__parameters:
+    planning_rate_hz: 2.0
+    status_publish_rate_hz: 2.0
+    vehicle_state_timeout_s: 1.0
+    autonomy_status_timeout_s: 1.0
+    trajectory_ttl_s: 3.0
+    require_autonomy_executing: false
+
+    # Review and set a shared origin contract before hardware use.
+    origin_mode: "first_vehicle_state"
+    origin_altitude_reference: "RELATIVE_HOME"
+
+    configured_origin_latitude_deg: .nan
+    configured_origin_longitude_deg: .nan
+    configured_origin_altitude_m: .nan
+    configured_local_east_m: 0.0
+    configured_local_north_m: 0.0
+    configured_local_up_m: 0.0
+
+    default_airspeed_mps: 22.0
+    default_acceptance_radius_m: 30.0
+    default_loiter_radius_m: 150.0
+    loiter_sample_count: 16
+    default_loiter_direction: "CLOCKWISE"
+
+    active_goal_topic: "/mission/active_goal"
+    vehicle_state_topic: "/vehicle/state"
+    autonomy_status_topic: "/autonomy/status"
+    trajectory_topic: "/trajectory"
+    planner_status_topic: "/planner/status"
+    origin_status_topic: "/planner/origin"

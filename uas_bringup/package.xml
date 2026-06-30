@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd"
+             schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>uas_bringup</name>
+  <version>0.1.0</version>
+  <description>Staged launch profiles and readiness tooling for the UAS autonomy stack.</description>
+
+  <maintainer email="maintainer@example.com">UAS Autonomy Team</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>drone_interfaces</exec_depend>
+
+  <exec_depend>uas_mavros_state_adapter</exec_depend>
+  <exec_depend>uas_safety_supervisor</exec_depend>
+  <exec_depend>uas_mission_manager</exec_depend>
+  <exec_depend>uas_planner</exec_depend>
+  <exec_depend>uas_guidance</exec_depend>
+  <exec_depend>uas_command_arbiter</exec_depend>
+  <exec_depend>uas_pymavlink_command_gateway</exec_depend>
+
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
